@@ -26,16 +26,16 @@ Os geradores e ferramentas podem permanecer em repositórios ou serviços indepe
 Recursos atualmente disponíveis:
 
 - Chaveiro com nome  
-  `https://marangoni.github.io/keychain-generator/`
+  `https://ubuntumaker-hto.github.io/keychain-generator/`
 
 - Chaveiro e card com emoji  
-  `https://marangoni.github.io/keychain-emoji-generator/`
+  `https://ubuntumaker-hto.github.io/keychain-emoji-generator/`
 
 - Chaveiro e card de futebol  
-  `https://marangoni.github.io/chaveiros-futebol/`
+  `https://ubuntumaker-hto.github.io/chaveiros-futebol/`
 
 - Chaveiro e card de personagens  
-  `https://marangoni.github.io/keychain-personagens/`
+  `https://ubuntumaker-hto.github.io/keychain-personagens/`
 
 - Caixa paramétrica  
   `https://boxes.hackerspace-bamberg.de/?language=pt_BR`
@@ -46,13 +46,13 @@ Recursos atualmente disponíveis:
 
 Organiza vários arquivos SVG automaticamente em pranchas para corte.
 
-`https://marangoni.github.io/agregador-svgs/`
+`https://ubuntumaker-hto.github.io/agregador-svgs/`
 
 ### Calibrador Laser VS6040
 
 Gera padrões de calibração de potência e velocidade para a cortadora laser VISUTEC VS6040.
 
-`https://marangoni.github.io/calibracao-laser-vs6040/`
+`https://ubuntumaker-hto.github.io/calibracao-laser-vs6040/`
 
 ### Enviar SVGs para Corte
 

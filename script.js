@@ -203,7 +203,7 @@ function adicionarCalibradorVs6040() {
 
             <a
                 class="botao-modelo"
-                href="https://marangoni.github.io/calibracao-laser-vs6040/"
+                href="https://ubuntumaker-hto.github.io/calibracao-laser-vs6040/"
                 target="_blank"
                 rel="noopener noreferrer"
             >
