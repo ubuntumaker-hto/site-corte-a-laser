@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## Não publicado
+
+- Referencia o documento central de monitoramento no README e esclarece a configuração de produção e a pendência da Medição otimizada. Base `36964b9`. Alteração em `README.md` e `CHANGELOG.md`.
+
 ## v0.1.0 (preparada para produção)
 
 - Integração do GA4 com Consent Mode básico, escolha persistente e revogação pelo rodapé. O catálogo usa uma preferência e um prefixo de cookies próprios. O modo de produção exige consentimento e uma das duas URLs oficiais do catálogo, sem parâmetros de consulta. Ambientes locais e experimentais continuam bloqueados.
