@@ -2,6 +2,8 @@
 
 Catálogo central de geradores, modelos e ferramentas para corte e gravação a laser do laboratório UbuntuMaker.
 
+Versão preparada para produção: **0.1.0**.
+
 ## Identidade visual
 
 A página utiliza a identidade visual do UbuntuMaker.
@@ -90,15 +92,16 @@ Webhook
 Google Apps Script
   ↓
 Pasta ativa do Google Drive
+```
 
 ## Estatísticas de visitas e consentimento
 
 O catálogo usa o mesmo mecanismo de consentimento do portal principal, em `analytics.js`, com Google Consent Mode básico e a propriedade `G-M36REG812P`. O aviso oferece **Aceitar** e **Recusar**. A preferência fica no navegador e pode ser alterada em **Preferências de cookies**, no rodapé. Recusar depois de aceitar bloqueia os eventos futuros e remove apenas os cookies de estatísticas deste catálogo. A escolha e o prefixo de cookies são próprios do catálogo, inclusive quando ele compartilha o domínio com o portal principal.
 
-O HTML experimental usa `environment: "test"`, que mantém a coleta desligada. Uma eventual implantação com `environment: "production"` só pode carregar a tag após consentimento e apenas em `https://ubuntumaker-hto.github.io/site-corte-a-laser/` ou no `index.html` dessa mesma pasta, sem parâmetros de consulta. As duas URLs são registradas com o mesmo endereço canônico e com o título do catálogo. Prévias, ambientes locais e outras rotas ficam fora da coleta.
+A versão 0.1.0 usa `environment: "production"` no `index.html`. A tag só é carregada após consentimento e apenas em `https://ubuntumaker-hto.github.io/site-corte-a-laser/` ou no `index.html` dessa mesma pasta, sem parâmetros de consulta. As duas URLs são registradas com o mesmo endereço canônico e com o título do catálogo. Prévias, ambientes locais e outras rotas ficam fora da coleta. O modo `environment: "test"` desativa a coleta inclusive nas URLs oficiais.
 
 O módulo registra apenas uma visualização do catálogo por ativação na página. Não acompanha filtros, links, downloads, formulários ou arquivos enviados. A configuração no código desativa os sinais do Google e a personalização de anúncios. Antes de uma eventual ativação, confirme no painel do GA4 que a Medição otimizada, os sinais do Google, a personalização de anúncios, a coleta de dados fornecidos pelo usuário e as integrações publicitárias estão desativados.
 
 ### Testes locais
 
-Na raiz do repositório, execute `python3 -m http.server 3100 --bind 127.0.0.1` e abra <http://127.0.0.1:3100/>. No ambiente UbuntuMaker, também é possível usar `/workspace/UbuntuMaker-setup/serve site-corte-a-laser 3100` e executar `python3 -B /workspace/UbuntuMaker-setup/smoke.py site-corte-a-laser`. O aviso funciona no teste local sem carregar a tag. Para testar a coleta em automação, intercepte a origem oficial e substitua a tag e os endpoints do Google por respostas locais, ativando o modo de produção apenas no HTML interceptado.
+Na raiz do repositório, execute `python3 -m http.server 3100 --bind 127.0.0.1` e abra <http://127.0.0.1:3100/>. No ambiente UbuntuMaker, também é possível usar `/workspace/UbuntuMaker-setup/serve site-corte-a-laser 3100` e executar `python3 -B /workspace/UbuntuMaker-setup/smoke.py site-corte-a-laser`. O aviso funciona no teste local sem carregar a tag. Para testar a coleta em automação, intercepte a origem oficial e substitua a tag e os endpoints do Google por respostas locais, servindo o HTML da versão candidata apenas na origem interceptada.
