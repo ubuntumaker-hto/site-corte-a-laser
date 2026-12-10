@@ -15,7 +15,24 @@
         content="Coleção de modelos e geradores para corte e gravação a laser do laboratório UbuntuMaker."
     >
 
-    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="style.css?v=7">
+    <meta name="referrer" content="no-referrer">
+    <script type="module">
+        import { initAnalytics } from "./analytics.js";
+
+        initAnalytics({
+            measurementId: "G-M36REG812P",
+            productionUrl: new URL("https://ubuntumaker-hto.github.io/site-corte-a-laser/"),
+            pageTitle: "Modelos Corte a Laser - UbuntuMaker",
+            environment: "production",
+            preferenceKey: "ubuntumaker-corte-a-laser-analytics-v1",
+            cookiePrefix: "um_corte_laser",
+            notice: document.querySelector("#aviso-cookies"),
+            preferences: document.querySelector("#preferencias-cookies"),
+            accept: document.querySelector("#aceitar-cookies"),
+            refuse: document.querySelector("#recusar-cookies"),
+        });
+    </script>
 </head>
 
 <body>
@@ -44,6 +61,14 @@
 
 </header>
 
+
+<section id="aviso-cookies" class="aviso-cookies" aria-label="Cookies de estatísticas" hidden>
+    <p>Com sua autorização, usamos cookies do Google Analytics para medir visitas ao catálogo.</p>
+    <div class="acoes-cookies">
+        <button id="aceitar-cookies" type="button">Aceitar</button>
+        <button id="recusar-cookies" type="button">Recusar</button>
+    </div>
+</section>
 
 <main>
 
@@ -756,6 +781,10 @@
             </span>
 
         </div>
+
+        <button id="preferencias-cookies" type="button" aria-controls="aviso-cookies" hidden>
+            Preferências de cookies
+        </button>
 
     </div>
 

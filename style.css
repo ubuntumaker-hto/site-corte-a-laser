@@ -1179,3 +1179,53 @@ button {
     }
 
 }
+
+/* Preferências de cookies */
+.aviso-cookies:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    width: min(calc(100% - 24px), var(--largura));
+    margin: 12px auto 0;
+    padding: 10px 14px;
+    border: 1px solid var(--borda-forte);
+    border-radius: 8px;
+    background: var(--superficie);
+    color: var(--texto);
+    font-size: .875rem;
+}
+
+.aviso-cookies p { margin: 0; }
+.acoes-cookies { display: flex; gap: 8px; }
+.acoes-cookies button,
+#preferencias-cookies {
+    color: var(--ubuntu-vinho);
+    font: inherit;
+    cursor: pointer;
+}
+
+.acoes-cookies button {
+    min-width: 84px;
+    min-height: 44px;
+    padding: 4px 12px;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    background: var(--superficie);
+}
+
+.acoes-cookies button:hover { background: var(--ubuntu-amarelo); }
+
+#preferencias-cookies {
+    padding: 4px 0;
+    border: 0;
+    background: none;
+    text-decoration: underline;
+}
+
+.acoes-cookies button:focus-visible,
+#preferencias-cookies:focus-visible {
+    outline: 3px solid var(--ubuntu-vinho);
+    outline-offset: 4px;
+}
